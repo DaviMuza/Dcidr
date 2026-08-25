@@ -1,3 +1,7 @@
+
+
+
+
 <p align="center">
   <img src="icon/Dcidricon.png" width="200" height="200">
 </p>
@@ -14,5 +18,4 @@
 <p align="center">
   <img src="screenshots/Dcidr Question Screenshot.png" width="250">
   <img src="screenshots/Dcidr Options Screenshot.png" width="250">
-  <img src="screenshots/screenshot-3.png" width="250">
 </p>
